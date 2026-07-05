@@ -34,10 +34,32 @@ export const metadata: Metadata = {
     description: "Where Young Ideas Become Research",
   },
   icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-icon.png",
+    icon: [
+      {
+        url: "/favicon_io/favicon-32x32.png?v=2",
+        sizes: "32x32",
+        type: "image/png",
+      },
+      {
+        url: "/favicon_io/favicon-16x16.png?v=2",
+        sizes: "16x16",
+        type: "image/png",
+      },
+      {
+        url: "/favicon_io/favicon.ico?v=2",
+        sizes: "any",
+      },
+    ],
+    apple: [
+      {
+        url: "/favicon_io/apple-touch-icon.png?v=2",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
   },
-    generator: 'v0.app'
+  manifest: "/favicon_io/site.webmanifest?v=2",
+  generator: 'v0.app'
 }
 
 export default function RootLayout({
