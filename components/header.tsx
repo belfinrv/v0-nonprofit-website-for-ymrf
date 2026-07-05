@@ -11,6 +11,7 @@ import { GetInvolvedModal } from "./get-involved-modal"
 const navItems = [
   { label: "About", href: "/about" },
   { label: "Programs", href: "/programs" },
+  { label: "STEM Academy", href: "/stem-academy" },
   { label: "Events", href: "/events" },
   { label: "Mentors", href: "/mentors" },
   { label: "Contact", href: "/contact" },
