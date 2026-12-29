@@ -14,7 +14,7 @@ export const events: YmrfEvent[] = [
     date: "Date to be announced",
     location: "Research Triangle Park area, NC",
     type: "Conference",
-    format: "In-Person",
+    format: "Hybrid",
     description:
       "Student researchers present posters and short talks, and get feedback from volunteer reviewers and judges.",
   },

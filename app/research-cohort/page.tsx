@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button"
 export const metadata: Metadata = {
   title: "Student Research Cohort | Young Minds Research Foundation",
   description:
-    "A mentored research cohort for about 15 high school students in the Research Triangle. Develop a project, write an abstract, and present your work.",
+    "A mentored research cohort for about 15 high school students, based in the Research Triangle. Develop a project, write an abstract, and present your work.",
 }
 
 const stages = [
