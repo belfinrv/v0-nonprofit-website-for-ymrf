@@ -47,12 +47,10 @@ const curriculum = [
 ]
 
 const schedule = [
-  { time: "2:40 PM", activity: "Student Check-In" },
-  { time: "3:00 PM", activity: "Homework Support" },
-  { time: "3:30 PM", activity: "STEM Lesson" },
-  { time: "4:20 PM", activity: "Snack & Break" },
-  { time: "4:35 PM", activity: "Hands-on Project" },
-  { time: "5:05 PM", activity: "Wrap-Up & Parent Pick-Up" },
+  { time: "2:40 PM", activity: "Arrival, attendance, homework, and snack" },
+  { time: "3:00 PM", activity: "STEM activity or project work" },
+  { time: "4:15 PM", activity: "Build, test, and collaborate" },
+  { time: "4:50 PM", activity: "Cleanup, wrap-up, and dismissal by 5:15 PM" },
 ]
 
 const benefits = [
@@ -89,7 +87,7 @@ const safety = [
   { icon: UserCheck, title: "Authorized Pickup", description: "Children are only released to parents or guardians on the approved pickup list." },
   { icon: Phone, title: "Emergency Contacts", description: "Emergency contact information is collected and kept on hand at all times." },
   { icon: Stethoscope, title: "Allergy & Medical Info", description: "Allergy and medical details are gathered during registration for each child's safety." },
-  { icon: ShieldCheck, title: "Trained Staff", description: "Instructors and volunteers are trained, with background checks for staff and volunteers where applicable." },
+  { icon: ShieldCheck, title: "Two Instructors", description: "Two instructors are on site for every session." },
   { icon: Mail, title: "Parent Communication", description: "Parents receive regular updates and important information via email." },
 ]
 
@@ -100,19 +98,19 @@ const faqs = [
   },
   {
     q: "When and where does the program meet?",
-    a: "We meet Monday through Friday from 2:40 PM to 5:15 PM at Scroggs Elementary School in Chapel Hill, NC.",
+    a: "We meet Monday through Friday from 2:40 PM to 5:15 PM in the STEM Trailer at Scroggs Elementary School in Chapel Hill, NC. The program runs on regular school days through June 11, 2027.",
   },
   {
     q: "Does my child need prior STEM experience?",
     a: "Not at all! Our program welcomes all skill levels. Lessons are designed to meet children where they are and grow their confidence.",
   },
   {
-    q: "Is a snack provided?",
-    a: "There is a dedicated snack and break time at 4:20 PM each day. Please let us know about any allergies during registration.",
+    q: "Should my child bring a snack?",
+    a: "Yes. Please send a snack each day, because we do not provide food. Some students have allergies, so please do not send anything containing peanuts or eggs.",
   },
   {
     q: "What is the daily schedule?",
-    a: "Students check in at 2:40 PM, receive homework support, participate in a STEM lesson and hands-on project, and are picked up by 5:15 PM.",
+    a: "Students arrive at 2:40 PM for homework and a snack, start their STEM activity at 3:00 PM, build and test from 4:15 PM, and are picked up by 5:15 PM.",
   },
   {
     q: "How do I register?",

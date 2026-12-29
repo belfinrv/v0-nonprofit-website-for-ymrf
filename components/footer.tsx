@@ -8,6 +8,7 @@ const quickLinks = [
   { label: "About Us", href: "/about" },
   { label: "Programs", href: "/programs" },
   { label: "Research Cohort", href: "/research-cohort" },
+  { label: "STEM Academy", href: "/stem-academy" },
   { label: "Events", href: "/events" },
   { label: "Volunteer", href: "/volunteers" },
   { label: "Become a Mentor", href: "/mentors" },

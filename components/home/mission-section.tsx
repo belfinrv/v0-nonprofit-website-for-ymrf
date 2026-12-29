@@ -14,8 +14,8 @@ const pillars = [
   },
   {
     icon: Trophy,
-    title: "Conferences & Challenges",
-    description: "Present your work, compete in hackathons, and network with peers and professionals.",
+    title: "Presenting Your Work",
+    description: "Share your results in a poster or talk, and get feedback from researchers and peers.",
   },
 ]
 

@@ -12,14 +12,13 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Young Minds Research Foundation | Where Young Ideas Become Research",
   description:
-    "YMRF empowers elementary, middle, and high school students to explore STEM research through mentorship, hands-on projects, and real scientific events. Join our research programs, boot camps, and hackathons.",
+    "YMRF empowers elementary, middle, and high school students to explore STEM research through mentorship, hands-on projects, and real scientific events. Join our research cohort, after-school STEM Academy, and boot camps.",
   keywords: [
     "STEM research",
     "elementary and middle school students",
     "mentorship",
     "science education",
     "research programs",
-    "hackathons",
   ],
   openGraph: {
     title: "Young Minds Research Foundation",

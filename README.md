@@ -8,10 +8,10 @@ YMRF provides a platform where young ideas become research. Our mission is to br
 
 ## Key Features
 
-- **Research Mentorship Program**: Hands-on project experience with professional researchers.
+- **Student Research Cohort**: A year-long, mentored research program for high school students.
+- **STEM & Innovation Academy**: After-school STEM for grades K to 5.
 - **STEM Boot Camps**: Intensive training in technical skills like Python, AI, and scientific writing..
-- **Hackathons & Challenges**: Team-based competitions solving real-world problems.
-- **Student Research Conference**: An annual event where students present their findings.
+- **Student Research Showcase**: A first showcase planned for December 2027, where students present their findings.
 
 ## Tech Stack
 

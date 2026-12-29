@@ -41,7 +41,6 @@ const roles = [
 const steps = [
   "Email us with the role you are interested in and a little about your background.",
   "We talk through what you would like to do and the time you have.",
-  "Volunteers who work directly with students complete our screening steps before they start.",
   "We match you with a student, a talk, or an event.",
 ]
 
