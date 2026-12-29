@@ -4,7 +4,7 @@ import { EventDetail } from "@/components/events/event-detail"
 
 export const metadata: Metadata = {
   title: "Events | Young Minds Research Foundation",
-  description: "Browse and register for upcoming YMRF events including conferences, hackathons, boot camps, and more.",
+  description: "Upcoming YMRF events for student researchers: a research showcase, virtual talks, boot camps, and workshops.",
 }
 
 export default function EventsPage() {
@@ -15,8 +15,7 @@ export default function EventsPage() {
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Events</h1>
           <p className="text-lg text-white/80 max-w-2xl mx-auto">
-            Join our conferences, hackathons, boot camps, and workshops. Connect with fellow researchers and advance
-            your skills.
+            Here is what we are planning. Dates are not set yet, so ask us to email you when they are.
           </p>
         </div>
       </section>

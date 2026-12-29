@@ -23,7 +23,7 @@ export function PartnersStrip() {
         </div>
 
         <p className="text-center text-xs text-muted-foreground mt-6">
-          Interested in partnering with YMRF? <a href="/contact" className="text-[#1FB6A6] hover:underline">Get in touch</a>
+          Interested in partnering with YMRF? <a href="/partners" className="text-[#1FB6A6] hover:underline">See how to take part</a>
         </p>
       </div>
     </section>

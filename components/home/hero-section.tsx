@@ -4,8 +4,8 @@ import { Users, Award, Calendar } from "lucide-react"
 
 const stats = [
   { icon: Users, value: "STEM", label: "Research & Mentorship" },
-  { icon: Award, value: "Free*", label: "Programs (Funding Dependent)" },
-  { icon: Calendar, value: "2026", label: "Launching This Year" },
+  { icon: Award, value: "Aid", label: "Need-Based Scholarships" },
+  { icon: Calendar, value: "2026", label: "Founded in Chapel Hill" },
 ]
 
 export function HeroSection() {
@@ -49,7 +49,7 @@ export function HeroSection() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-[#1FB6A6] text-sm font-medium mb-6">
             <span className="w-2 h-2 rounded-full bg-[#1FB6A6] animate-pulse" />
-            Applications Open for 2026 Cohort
+            Research Cohort Interest List Open
           </div>
 
           {/* Headline */}

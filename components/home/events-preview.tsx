@@ -3,30 +3,7 @@ import { SectionHeader } from "@/components/section-header"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Calendar, MapPin } from "lucide-react"
-
-const events = [
-  {
-    title: "YMRF Student Research Conference",
-    date: "Coming Summer 2026",
-    location: "North Carolina (Hybrid)",
-    type: "Conference",
-    description: "Present your research, attend keynotes, and network with peers and professionals.",
-  },
-  {
-    title: "AI for Good Hackathon",
-    date: "Coming 2026",
-    location: "Online",
-    type: "Hackathon",
-    description: "Team-based hackathon focused on AI solutions for social impact.",
-  },
-  {
-    title: "Python for Research Boot Camp",
-    date: "Coming 2026",
-    location: "Online",
-    type: "Boot Camp",
-    description: "Intensive program on Python, data analysis, and scientific visualization.",
-  },
-]
+import { events } from "@/lib/events"
 
 export function EventsPreview() {
   return (
@@ -39,7 +16,7 @@ export function EventsPreview() {
         />
 
         <div className="grid md:grid-cols-3 gap-6 mt-12">
-          {events.map((event) => (
+          {events.slice(0, 3).map((event) => (
             <Card key={event.title} className="group hover:shadow-lg transition-all">
               <CardHeader>
                 <div className="flex items-center gap-2 mb-2">
@@ -62,7 +39,7 @@ export function EventsPreview() {
                   </div>
                 </div>
                 <Button asChild size="sm" className="w-full bg-[#0B3C5D] hover:bg-[#0a3250] text-white">
-                  <Link href="/events">Register</Link>
+                  <Link href="/events">See details</Link>
                 </Button>
               </CardContent>
             </Card>
