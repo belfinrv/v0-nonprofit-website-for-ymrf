@@ -11,7 +11,7 @@ export interface YmrfEvent {
 export const events: YmrfEvent[] = [
   {
     title: "Student Research Showcase",
-    date: "Date to be announced",
+    date: "December 2027, date to be announced",
     location: "Research Triangle Park area, NC",
     type: "Conference",
     format: "Hybrid",

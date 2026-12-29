@@ -10,19 +10,19 @@ import { Button } from "@/components/ui/button"
 export const metadata: Metadata = {
   title: "Student Research Cohort | Young Minds Research Foundation",
   description:
-    "A mentored research cohort for about 15 high school students, based in the Research Triangle. Develop a project, write an abstract, and present your work.",
+    "A year-long, mentored research cohort for about 15 high school students, based in the Research Triangle. Develop a project, write an abstract, and present your work.",
 }
 
 const stages = [
   {
     icon: Compass,
     title: "Find a question",
-    description: "Work with a mentor to turn an interest into a question you can realistically investigate.",
+    description: "Use our weekly calls to turn an interest into a question you can realistically investigate.",
   },
   {
     icon: FlaskConical,
     title: "Do the research",
-    description: "Plan your method, gather and analyze evidence, and check in regularly on your progress.",
+    description: "Plan your method, gather and analyze evidence, and work one-to-one with a mentor from March.",
   },
   {
     icon: PenLine,
@@ -33,7 +33,7 @@ const stages = [
     icon: Presentation,
     title: "Present it",
     description:
-      "Share your work at a student showcase we are planning in the Research Triangle Park area, and get help finding other conferences and competitions that accept high school research.",
+      "Share your work at the student showcase we are planning for the end of the year in the Research Triangle Park area, and get help finding other conferences and competitions that accept high school research.",
   },
 ]
 
@@ -51,8 +51,8 @@ const faqs = [
     a: "There will be a fee on a sliding scale, and scholarships for students who need them. We will share the amounts before applications open.",
   },
   {
-    q: "When does it start?",
-    a: "Dates and format will be shared with everyone on the interest list before applications open.",
+    q: "When does it run?",
+    a: "Through 2027, with online calls every Saturday and one-to-one mentoring from March. We will email the start date to the interest list before applications open.",
   },
   {
     q: "Will my project be accepted at a conference?",
@@ -65,7 +65,7 @@ export default function ResearchCohortPage() {
     <>
       <PageHero
         title="Student Research Cohort"
-        description="A small, mentored group of high school students who each take a research project from first question to finished presentation."
+        description="A small, year-long program for high school students, with weekly online calls and a mentor. Students each take a research project from first question to finished presentation."
       >
         <Button asChild size="lg" className="bg-[#F4C430] hover:bg-[#e0b420] text-[#0B3C5D]">
           <a href="#interest">Join the interest list</a>
