@@ -49,7 +49,7 @@ const whyItMatters = [
 const boardMembers = [
   {
     name: "Dr. Belfin Robinson",
-    role: "Advisory Board Member",
+    role: "Executive Director and Board Member",
     affiliation: "YMRF",
     image: "/Belfin Robinson Vimala.jpg",
     imagePosition: "object-top",
@@ -57,7 +57,7 @@ const boardMembers = [
   },
   {
     name: "Dr. Florence Martin",
-    role: "Advisory Board Member",
+    role: "Board Member",
     affiliation: "YMRF",
     image: "/florance_martinPhoto.png",
     imagePosition: "object-top",
@@ -65,7 +65,7 @@ const boardMembers = [
   },
   {
     name: "Dr. Andrew Jeyabose Sundar",
-    role: "Advisory Board Member",
+    role: "Board Member",
     affiliation: "YMRF",
     image: "/Andrew_photo.jpeg",
     imagePosition: "object-[center_20%]",
@@ -154,11 +154,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Board of Advisors */}
+      {/* Board of Directors */}
       <section className="py-20 bg-muted/50">
         <div className="container mx-auto px-4">
           <SectionHeader
-            badge="Board of Advisors"
+            badge="Board of Directors"
             title="Our Leadership"
             description="Dedicated researchers and educators guiding YMRF's mission and strategic direction."
           />

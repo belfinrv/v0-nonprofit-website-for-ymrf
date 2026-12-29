@@ -12,7 +12,7 @@ const goals = [
     icon: Rocket,
     title: "What We're Building",
     description:
-      "Mentorship programs, STEM boot camps, hackathons, and a student research showcase — all designed to give young minds hands-on exposure to real science.",
+      "A mentored research cohort, an after-school STEM program, boot camps, and a student research showcase, all designed to give young minds hands-on exposure to real science.",
   },
   {
     icon: GraduationCap,

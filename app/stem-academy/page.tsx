@@ -87,7 +87,7 @@ const safety = [
   { icon: UserCheck, title: "Authorized Pickup", description: "Children are only released to parents or guardians on the approved pickup list." },
   { icon: Phone, title: "Emergency Contacts", description: "Emergency contact information is collected and kept on hand at all times." },
   { icon: Stethoscope, title: "Allergy & Medical Info", description: "Allergy and medical details are gathered during registration for each child's safety." },
-  { icon: ShieldCheck, title: "Trained Staff", description: "Instructors and volunteers are trained, with background checks for staff and volunteers where applicable." },
+  { icon: ShieldCheck, title: "Two Instructors", description: "Two instructors are on site for every session." },
   { icon: Mail, title: "Parent Communication", description: "Parents receive regular updates and important information via email." },
 ]
 

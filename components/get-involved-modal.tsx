@@ -19,7 +19,7 @@ const options = [
   {
     icon: GraduationCap,
     title: "Student",
-    description: "Apply for research programs, boot camps, and hackathons",
+    description: "See our programs for grades K to 12",
     href: "/programs",
     color: "bg-[#1FB6A6]",
   },

@@ -2,7 +2,7 @@ import Link from "next/link"
 import { SectionHeader } from "@/components/section-header"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { ArrowRight, Blocks, FlaskConical, Laptop, Users, Zap } from "lucide-react"
+import { ArrowRight, Blocks, Laptop, Users } from "lucide-react"
 
 const programs = [
   {
@@ -20,25 +20,11 @@ const programs = [
     href: "/stem-academy",
   },
   {
-    icon: FlaskConical,
-    title: "Research Mentorship Program",
-    description: "8-12 week program pairing students with research mentors for hands-on project experience.",
-    duration: "8-12 weeks",
-    href: "/programs#mentorship",
-  },
-  {
     icon: Laptop,
     title: "STEM Boot Camps",
     description: "Intensive 1-2 week training in Python, AI, scientific writing, and data visualization.",
     duration: "1-2 weeks",
     href: "/programs#bootcamps",
-  },
-  {
-    icon: Zap,
-    title: "Hackathons & Challenges",
-    description: "Team-based competitions solving real-world problems with judging and awards.",
-    duration: "Weekend events",
-    href: "/programs#hackathons",
   },
 ]
 
@@ -52,7 +38,7 @@ export function ProgramsPreview() {
           description="Choose from our range of programs designed to develop your research skills and scientific thinking."
         />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
           {programs.map((program) => (
             <Card key={program.title} className="group hover:shadow-lg transition-all hover:border-[#1FB6A6]/30">
               <CardHeader>
