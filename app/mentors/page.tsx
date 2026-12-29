@@ -162,7 +162,7 @@ export default function MentorsPage() {
               </div>
               <h3 className="text-xl font-semibold text-[#0B3C5D] mb-3">Email Us to Apply</h3>
               <p className="text-muted-foreground mb-6 max-w-md mx-auto">
-                Introduce yourself, share your research background, and tell us why you'd like to mentor with YMRF. We'll get back to you within 48 hours.
+                Introduce yourself, share your research background, and tell us why you'd like to mentor with YMRF. We do a background check before mentors start. We'll get back to you within 48 hours.
               </p>
               <a
                 href="mailto:contact@ymrf.org?subject=Mentor%20Application%20%E2%80%93%20YMRF"
