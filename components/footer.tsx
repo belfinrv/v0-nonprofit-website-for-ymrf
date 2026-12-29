@@ -2,12 +2,17 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Mail, MapPin, Phone } from "lucide-react"
+import { EIN, donationsOpen } from "@/lib/donations"
 
 const quickLinks = [
   { label: "About Us", href: "/about" },
   { label: "Programs", href: "/programs" },
+  { label: "Research Cohort", href: "/research-cohort" },
   { label: "Events", href: "/events" },
+  { label: "Volunteer", href: "/volunteers" },
   { label: "Become a Mentor", href: "/mentors" },
+  { label: "Partners", href: "/partners" },
+  ...(donationsOpen ? [{ label: "Donate", href: "/donate" }] : []),
   { label: "Contact", href: "/contact" },
 ]
 
@@ -95,7 +100,7 @@ export function Footer() {
               © {currentYear} Young Minds Research Foundation, Inc. All rights reserved.
             </p>
             <p className="text-white/40 text-xs text-center md:text-right max-w-md">
-              YMRF is a nonprofit organization. Donations may be tax-deductible as permitted by law.
+              YMRF is a 501(c)(3) nonprofit organization, EIN {EIN}. Donations are tax-deductible to the extent allowed by law.
             </p>
           </div>
         </div>

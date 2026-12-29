@@ -1,6 +1,6 @@
 "use client"
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
-import { GraduationCap, Users, Building2 } from "lucide-react"
+import { GraduationCap, Handshake, Users, Building2 } from "lucide-react"
 import Link from "next/link"
 
 interface GetInvolvedModalProps {
@@ -18,9 +18,16 @@ const options = [
   },
   {
     icon: Users,
-    title: "Mentor",
-    description: "Guide the next generation of researchers",
-    href: "/mentors",
+    title: "Volunteer",
+    description: "Mentor a student, give a talk, or judge posters",
+    href: "/volunteers",
+    color: "bg-[#0B3C5D]",
+  },
+  {
+    icon: Handshake,
+    title: "Partner",
+    description: "Sponsor, host, or volunteer as an organization",
+    href: "/partners",
     color: "bg-[#0B3C5D]",
   },
   {

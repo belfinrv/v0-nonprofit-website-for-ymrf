@@ -19,7 +19,7 @@ import {
   Code,
 } from "lucide-react"
 import Link from "next/link"
-import { StudentApplicationForm } from "@/components/forms/student-application-form"
+import { EmailCta } from "@/components/email-cta"
 
 export const metadata: Metadata = {
   title: "Programs | Young Minds Research Foundation",
@@ -294,12 +294,16 @@ export default function ProgramsPage() {
           <SectionHeader
             badge="Apply Now"
             title="Start Your Research Journey"
-            description="Complete the application below to be considered for our programs. We review applications on a rolling basis."
+            description="Tell us which program interests you and we will reply with next steps."
           />
 
-          <div className="max-w-2xl mx-auto mt-12">
-            <StudentApplicationForm />
-          </div>
+          <EmailCta
+            title="Apply by email"
+            description="Send us a short email to apply. If you are under 18, please copy a parent or guardian."
+            buttonLabel="Email your application"
+            subject="Student application"
+            fields={["Student first name", "Grade", "School", "Parent or guardian name and email", "Program", "Why you are interested"]}
+          />
         </div>
       </section>
 

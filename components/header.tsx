@@ -7,13 +7,16 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { Menu } from "lucide-react"
 import Image from "next/image"
 import { GetInvolvedModal } from "./get-involved-modal"
+import { donationsOpen } from "@/lib/donations"
 
 const navItems = [
   { label: "About", href: "/about" },
   { label: "Programs", href: "/programs" },
+  { label: "Research Cohort", href: "/research-cohort" },
   { label: "STEM Academy", href: "/stem-academy" },
   { label: "Events", href: "/events" },
-  { label: "Mentors", href: "/mentors" },
+  { label: "Volunteer", href: "/volunteers" },
+  { label: "Partners", href: "/partners" },
   { label: "Contact", href: "/contact" },
 ]
 
@@ -52,7 +55,7 @@ export function Header() {
             </Link>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center gap-1">
+            <nav className="hidden xl:flex items-center gap-1">
               {navItems.map((item) => (
                 <Link
                   key={item.href}
@@ -66,6 +69,11 @@ export function Header() {
 
             {/* CTA + Mobile Menu */}
             <div className="flex items-center gap-3">
+              {donationsOpen && (
+                <Button asChild className="bg-[#F4C430] hover:bg-[#e0b420] text-[#0B3C5D]">
+                  <Link href="/donate">Donate</Link>
+                </Button>
+              )}
               <Button
                 onClick={() => setIsModalOpen(true)}
                 className="hidden sm:flex bg-[#1FB6A6] hover:bg-[#1a9e90] text-white"
@@ -76,7 +84,7 @@ export function Header() {
               {/* Mobile Menu */}
               <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
-                  <Button variant="ghost" size="icon" className="lg:hidden">
+                  <Button variant="ghost" size="icon" className="xl:hidden">
                     <Menu className="h-5 w-5" />
                     <span className="sr-only">Toggle menu</span>
                   </Button>
@@ -102,12 +110,17 @@ export function Header() {
                         {item.label}
                       </Link>
                     ))}
+                    {donationsOpen && (
+                      <Button asChild className="mt-4 bg-[#F4C430] hover:bg-[#e0b420] text-[#0B3C5D]">
+                        <Link href="/donate" onClick={() => setIsMobileMenuOpen(false)}>Donate</Link>
+                      </Button>
+                    )}
                     <Button
                       onClick={() => {
                         setIsMobileMenuOpen(false)
                         setIsModalOpen(true)
                       }}
-                      className="mt-4 bg-[#1FB6A6] hover:bg-[#1a9e90] text-white"
+                      className="bg-[#1FB6A6] hover:bg-[#1a9e90] text-white"
                     >
                       Get Involved
                     </Button>
