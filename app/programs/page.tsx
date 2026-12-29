@@ -51,7 +51,7 @@ const faqItems = [
   {
     question: "How much do programs cost?",
     answer:
-      "YMRF is committed to accessibility. Many of our programs are free or low-cost. We also offer need-based scholarships for all paid programs. Financial circumstances should never be a barrier to participating.",
+      "YMRF is committed to accessibility. Costs vary by program, and we offer need-based scholarships for all paid programs. Financial circumstances should never be a barrier to participating.",
   },
   {
     question: "What is the time commitment?",

@@ -47,8 +47,12 @@ const faqs = [
     a: "About 15, so that every student gets real time with a mentor.",
   },
   {
-    q: "When does it start, and what does it cost?",
-    a: "Dates, format, and any cost will be shared with everyone on the interest list before applications open.",
+    q: "What does it cost?",
+    a: "There will be a fee on a sliding scale, and scholarships for students who need them. We will share the amounts before applications open.",
+  },
+  {
+    q: "When does it start?",
+    a: "Dates and format will be shared with everyone on the interest list before applications open.",
   },
   {
     q: "Will my project be accepted at a conference?",

@@ -2,7 +2,7 @@ export interface YmrfEvent {
   title: string
   date: string
   location: string
-  type: string
+  type: "Conference" | "Talk" | "Boot Camp" | "Workshop"
   format: "Virtual" | "In-Person" | "Hybrid"
   description: string
 }

@@ -1,6 +1,6 @@
 "use client"
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog"
-import { GraduationCap, Handshake, Users, Building2 } from "lucide-react"
+import { FlaskConical, GraduationCap, Handshake, Users, Building2 } from "lucide-react"
 import Link from "next/link"
 
 interface GetInvolvedModalProps {
@@ -9,6 +9,13 @@ interface GetInvolvedModalProps {
 }
 
 const options = [
+  {
+    icon: FlaskConical,
+    title: "Research Cohort",
+    description: "High school students: join the interest list",
+    href: "/research-cohort",
+    color: "bg-[#1FB6A6]",
+  },
   {
     icon: GraduationCap,
     title: "Student",
