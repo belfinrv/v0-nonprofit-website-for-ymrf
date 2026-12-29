@@ -24,7 +24,7 @@ import { EmailCta } from "@/components/email-cta"
 export const metadata: Metadata = {
   title: "Programs | Young Minds Research Foundation",
   description:
-    "Explore YMRF's research mentorship programs, STEM boot camps, hackathons, and student research conferences.",
+    "Explore YMRF's research mentorship programs, STEM boot camps, hackathons, and student research showcase.",
 }
 
 const tracks = [
@@ -46,7 +46,7 @@ const faqItems = [
   {
     question: "Who can apply to YMRF programs?",
     answer:
-      "Our programs are open to high school students (grades 9-12) with a passion for STEM. No prior research experience is required—just curiosity and commitment. We welcome students from all backgrounds and schools.",
+      "Our research programs are for high school students in grades 9 to 12, and no earlier research experience is needed. Our after-school STEM Academy at Scroggs Elementary is for grades K to 5.",
   },
   {
     question: "How much do programs cost?",
@@ -61,12 +61,12 @@ const faqItems = [
   {
     question: "Are programs virtual or in-person?",
     answer:
-      "We offer both! Most mentorship programs are conducted virtually to maximize accessibility. Boot camps and conferences may be hybrid or in-person depending on location. Check individual program listings for details.",
+      "We offer both! Most mentorship programs are conducted virtually to maximize accessibility. Boot camps and events may be hybrid or in-person depending on location. Check individual program listings for details.",
   },
   {
     question: "Do participants receive certificates or awards?",
     answer:
-      "Yes! All program completers receive certificates of completion. Outstanding participants may receive awards, recognition at our conferences, and letters of recommendation from mentors for college applications.",
+      "Yes! All program completers receive certificates of completion. Outstanding participants may receive awards, recognition at our events, and letters of recommendation from mentors for college applications.",
   },
 ]
 
@@ -81,6 +81,36 @@ export default function ProgramsPage() {
             Discover pathways to research excellence through mentorship, intensive training, and collaborative
             challenges.
           </p>
+        </div>
+      </section>
+
+      {/* Programs with their own pages */}
+      <section className="pt-20 bg-background">
+        <div className="container mx-auto px-4 grid md:grid-cols-2 gap-6">
+          {[
+            {
+              title: "Student Research Cohort",
+              text: "Grades 9 to 12. A small, year-long program for 2027 with weekly online calls and a mentor. The interest list is open.",
+              href: "/research-cohort",
+              label: "About the cohort",
+            },
+            {
+              title: "Young Minds STEM & Innovation Academy",
+              text: "Grades K to 5. After-school coding, robotics, engineering, and science at Scroggs Elementary in Chapel Hill.",
+              href: "/stem-academy",
+              label: "About the STEM Academy",
+            },
+          ].map((program) => (
+            <Card key={program.href} className="hover:shadow-md transition-shadow">
+              <CardContent className="pt-6">
+                <h2 className="text-xl font-bold text-[#0B3C5D] mb-2">{program.title}</h2>
+                <p className="text-muted-foreground mb-6">{program.text}</p>
+                <Button asChild className="bg-[#1FB6A6] hover:bg-[#1a9e90] text-white">
+                  <Link href={program.href}>{program.label}</Link>
+                </Button>
+              </CardContent>
+            </Card>
+          ))}
         </div>
       </section>
 
@@ -124,7 +154,7 @@ export default function ProgramsPage() {
                 {[
                   "Weekly mentor meetings and check-ins",
                   "Structured research methodology training",
-                  "Final poster or presentation at YMRF conference",
+                  "Final poster or presentation",
                   "Certificate of completion and recommendation letters",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
@@ -259,19 +289,17 @@ export default function ProgramsPage() {
                   <Presentation className="w-6 h-6 text-white" />
                 </div>
               </div>
-              <h2 className="text-3xl font-bold text-white mb-4">Student Research Conference</h2>
+              <h2 className="text-3xl font-bold text-white mb-4">Student Research Showcase</h2>
               <p className="text-white/80 mb-6 leading-relaxed">
-                Our annual conference brings together student researchers to present their work, attend keynote
-                sessions, and network with peers and professionals. It is a celebration of young minds making real
-                contributions to science.
+                We are planning our first student research showcase for December 2027 in the Research Triangle Park
+                area. Student researchers will present their work and get feedback from volunteer reviewers and judges.
               </p>
 
               <div className="space-y-3">
                 {[
-                  "Poster sessions",
-                  "Lightning talks",
-                  "Keynote speakers from industry & academia",
-                  "Networking opportunities",
+                  "Student posters",
+                  "Short talks",
+                  "Feedback from reviewers and judges",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-sm text-white/70">
                     <CheckCircle2 className="w-4 h-4 text-[#1FB6A6] mt-0.5 flex-shrink-0" />
@@ -281,7 +309,7 @@ export default function ProgramsPage() {
               </div>
 
               <Button asChild className="mt-8 bg-[#1FB6A6] hover:bg-[#1a9e90] text-white">
-                <Link href="/events">View Conference Details</Link>
+                <Link href="/events">See planned events</Link>
               </Button>
             </div>
           </div>
@@ -308,7 +336,7 @@ export default function ProgramsPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 bg-muted/50">
+      <section id="faq" className="py-20 bg-muted/50 scroll-mt-20">
         <div className="container mx-auto px-4">
           <SectionHeader badge="FAQ" title="Frequently Asked Questions" />
 

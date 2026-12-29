@@ -23,9 +23,9 @@ const whatWeDo = [
   },
   {
     icon: Rocket,
-    title: "Events & Competitions",
+    title: "Events",
     description:
-      "We host conferences, hackathons, and boot camps that challenge students and showcase their achievements.",
+      "We are planning a student research showcase, talks, boot camps, and workshops where students can learn and share their work.",
   },
 ]
 

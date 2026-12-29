@@ -12,7 +12,7 @@ const goals = [
     icon: Rocket,
     title: "What We're Building",
     description:
-      "Mentorship programs, STEM boot camps, hackathons, and a student research conference — all designed to give young minds hands-on exposure to real science.",
+      "Mentorship programs, STEM boot camps, hackathons, and a student research showcase — all designed to give young minds hands-on exposure to real science.",
   },
   {
     icon: GraduationCap,
@@ -27,6 +27,7 @@ export function ImpactSection() {
     <section className="py-20 bg-[#0B3C5D]">
       <div className="container mx-auto px-4">
         <SectionHeader
+          onDark
           badge="Our Purpose"
           title="Building the Future of STEM"
           description="YMRF is a newly launched nonprofit with a bold mission: to make research accessible to elementary, middle, and high school students everywhere."

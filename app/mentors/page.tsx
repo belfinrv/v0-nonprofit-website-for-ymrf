@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 import { SectionHeader } from "@/components/section-header"
-import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle2, Clock, Heart, Award, FileText, Users, Mail } from "lucide-react"
 
@@ -14,7 +13,7 @@ const expectations = [
   {
     icon: Clock,
     title: "Time Commitment",
-    description: "1-2 hours per week for 8-12 weeks, with flexible scheduling to fit your calendar.",
+    description: "Mentoring for our 2027 research cohort starts in March. We agree the weekly time with you before you begin.",
   },
   {
     icon: Users,
@@ -24,7 +23,7 @@ const expectations = [
   {
     icon: FileText,
     title: "Structured Support",
-    description: "Access mentor training, curriculum guides, and ongoing support from YMRF staff.",
+    description: "We introduce you to your student, share the project plan, and stay in touch throughout.",
   },
 ]
 
@@ -66,8 +65,8 @@ export default function MentorsPage() {
                 build confidence in their abilities.
               </p>
               <p className="text-muted-foreground mb-8 leading-relaxed">
-                Many of our mentors are graduate students, postdocs, and industry professionals who remember how
-                impactful early research exposure was in their own journeys. Now, they pay it forward.
+                The role suits graduate students, postdocs, faculty, and industry professionals who remember how much early
+                research experience can matter.
               </p>
 
               <div className="flex items-center gap-4">
@@ -82,8 +81,8 @@ export default function MentorsPage() {
             <div className="relative">
               <div className="aspect-square rounded-2xl overflow-hidden">
                 <img
-                  src="/mentor-helping-student-with-research-project.jpg"
-                  alt="Mentor working with student"
+                  src="/high-school-students-doing-science-research-in-lab.jpg"
+                  alt="Students working on a science project in a lab"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -128,24 +127,13 @@ export default function MentorsPage() {
                   </div>
                 ))}
               </div>
-
-              <div className="mt-8">
-                <Button
-                  variant="outline"
-                  className="border-[#0B3C5D] text-[#0B3C5D] hover:bg-[#0B3C5D] hover:text-white bg-transparent"
-                >
-                  <FileText className="w-4 h-4 mr-2" />
-                  Download Mentor Handbook
-                </Button>
-              </div>
             </div>
 
             <div className="bg-[#0B3C5D] rounded-2xl p-8 text-white">
               <Award className="w-12 h-12 text-[#F4C430] mb-6" />
               <h3 className="text-2xl font-bold mb-4">Recognition Program</h3>
               <p className="text-white/80 mb-6">
-                Outstanding mentors are recognized annually at our Spring Research Conference. Top mentors receive
-                awards and opportunities to speak at events.
+                We plan to recognize mentors at our first student research showcase, planned for December 2027.
               </p>
               <div className="space-y-2 text-sm text-white/70">
                 <p>• Certificate of Mentor Excellence</p>
