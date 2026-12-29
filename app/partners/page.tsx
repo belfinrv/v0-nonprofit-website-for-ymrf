@@ -20,7 +20,7 @@ const ways = [
   {
     icon: Users,
     title: "Send volunteers",
-    description: "Offer employees a way to mentor students, speak about their work, or judge student posters.",
+    description: "Offer employees a way to mentor students, speak about their work, or judge student posters. We do a background check before volunteers start working with students.",
   },
   {
     icon: Building,
