@@ -51,13 +51,14 @@ const weekly = [
     description:
       "In other weeks, Dr. Belfin Robinson leads a session on how to conduct research, from reading papers to presenting results.",
   },
-  {
-    icon: MessageCircle,
-    title: "15-minute one-on-ones",
-    description:
-      "Students can ask for a short one-on-one with Dr. Robinson to fine-tune their research, depending on availability.",
-  },
 ]
+
+const oneOnOnes = {
+  icon: MessageCircle,
+  title: "Extra: 15-minute one-on-ones on request",
+  description:
+    "Outside the weekly call, students can ask for a short one-on-one with Dr. Robinson to fine-tune their research, depending on availability.",
+}
 
 const faqs = [
   {
@@ -111,10 +112,15 @@ export default function ResearchCohortPage() {
             title="An hour together every week"
             description="Each Saturday call is either a talk by an invited researcher or a session on research skills."
           />
-          <div className="grid md:grid-cols-3 gap-6">
-            {weekly.map((item) => (
-              <InfoCard key={item.title} {...item} />
-            ))}
+          <div className="max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-6">
+              {weekly.map((item) => (
+                <InfoCard key={item.title} {...item} />
+              ))}
+            </div>
+            <div className="mt-10 pt-10 border-t border-border">
+              <InfoCard {...oneOnOnes} />
+            </div>
           </div>
         </div>
       </section>
@@ -137,7 +143,7 @@ export default function ResearchCohortPage() {
                   10 years, worked in industry for 4 years, and spent 5 years in research at UNC-Chapel Hill.
                 </p>
                 <p>
-                  Dr. Robinson has personally trained many students in research. At conferences such as AMIA, the American
+                  Dr. Robinson has a great passion for working with students and has personally trained many of them in research. At conferences such as AMIA, the American
                   Medical Informatics Association&apos;s meeting, Dr. Robinson met many high school students giving short
                   talks and presenting posters. The cohort brings that kind of training into one organized program.
                 </p>
