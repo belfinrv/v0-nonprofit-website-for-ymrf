@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button"
 export const metadata: Metadata = {
   title: "Student Research Cohort | Young Minds Research Foundation",
   description:
-    "A year-long, mentored research cohort for about 15 high school students, based in the Research Triangle. Develop a project, write an abstract, and present your work.",
+    "A year-long, mentored research cohort for about 25 high school students, based in the Research Triangle. Develop a project, write an abstract, and present your work.",
 }
 
 const INTEREST_FORM_URL = "https://forms.gle/MVj4VotSZUDhw8Ue8"
@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: "How many students take part?",
-    a: "About 15, so that every student gets real time with a mentor.",
+    a: "About 25, so that every student gets real time with a mentor.",
   },
   {
     q: "What does it cost?",
