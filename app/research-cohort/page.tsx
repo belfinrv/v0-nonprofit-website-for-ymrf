@@ -66,6 +66,10 @@ const faqs = [
     a: "Highly motivated high school students in grades 9 to 12. You do not need earlier research experience.",
   },
   {
+    q: "Do I need to live near the Research Triangle?",
+    a: "No. The calls and mentoring are online, so students elsewhere in the US and in other countries can take part.",
+  },
+  {
     q: "How many students take part?",
     a: "About 15, so that every student gets real time with a mentor.",
   },
