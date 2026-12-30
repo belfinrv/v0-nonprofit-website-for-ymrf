@@ -12,7 +12,7 @@ const options = [
   {
     icon: FlaskConical,
     title: "Research Cohort",
-    description: "High school students: join the interest list",
+    description: "High school students: fill in the interest form",
     href: "/research-cohort",
     color: "bg-[#1FB6A6]",
   },

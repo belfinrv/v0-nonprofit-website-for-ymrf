@@ -49,7 +49,7 @@ export function HeroSection() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-[#1FB6A6] text-sm font-medium mb-6">
             <span className="w-2 h-2 rounded-full bg-[#1FB6A6] animate-pulse" />
-            Research Cohort Interest List Open
+            Research Cohort Interest Form Open
           </div>
 
           {/* Headline */}
