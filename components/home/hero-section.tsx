@@ -1,3 +1,4 @@
+import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Users, Award, Calendar } from "lucide-react"
@@ -33,17 +34,16 @@ export function HeroSection() {
 
       <div className="container mx-auto px-4 py-20 md:py-28 lg:py-32 relative">
         <div className="max-w-4xl mx-auto text-center">
-          {/* Animated Logo */}
+          {/* Logo */}
           <div className="mb-8">
-            <video
-              autoPlay
-              loop
-              muted
-              playsInline
-              className="w-40 h-40 md:w-52 md:h-52 mx-auto object-contain"
-            >
-              <source src="/ymrf-logo-animation.mp4" type="video/mp4" />
-            </video>
+            <Image
+              src="/ymrf-logo.png"
+              alt="Young Minds Research Foundation logo"
+              width={208}
+              height={208}
+              priority
+              className="w-40 h-40 md:w-52 md:h-52 mx-auto object-contain rounded-2xl bg-white p-2"
+            />
           </div>
 
           {/* Badge */}
