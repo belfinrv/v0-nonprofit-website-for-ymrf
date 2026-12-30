@@ -1,7 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { BookOpen, Compass, FlaskConical, MessageCircle, Mic, PenLine, Presentation } from "lucide-react"
-import { EmailCta } from "@/components/email-cta"
 import { InfoCard } from "@/components/info-card"
 import { PageHero } from "@/components/page-hero"
 import { SectionHeader } from "@/components/section-header"
@@ -12,6 +11,8 @@ export const metadata: Metadata = {
   description:
     "A year-long, mentored research cohort for about 15 high school students, based in the Research Triangle. Develop a project, write an abstract, and present your work.",
 }
+
+const INTEREST_FORM_URL = "https://forms.gle/MVj4VotSZUDhw8Ue8"
 
 const stages = [
   {
@@ -40,15 +41,15 @@ const stages = [
 const weekly = [
   {
     icon: Mic,
-    title: "Talks by researchers",
+    title: "Talks by invited speakers",
     description:
-      "We plan to invite top researchers and scientists in medicine and AI to talk about their work and answer questions. We will announce speakers as they confirm.",
+      "We plan to invite doctors, top researchers and scientists in medicine and AI to talk about their work and answer questions. We will announce speakers as they confirm.",
   },
   {
     icon: BookOpen,
     title: "How to do research",
     description:
-      "In other weeks, we plan for researchers, scientists and PhD students to lead sessions on how to conduct research, from reading papers to presenting results.",
+      "In other weeks, we plan for researchers, scientists, medical students and PhD students to lead sessions on how to conduct research, from reading papers to presenting results.",
   },
 ]
 
@@ -78,7 +79,7 @@ const faqs = [
   },
   {
     q: "When does it run?",
-    a: "Through 2027, with a one-hour online call every Saturday and one-to-one mentoring from March. We will email the start date to the interest list before applications open.",
+    a: "Through 2027, with a one-hour online call every Saturday and one-to-one mentoring from March. We will email the start date to everyone who fills in the interest form before applications open.",
   },
   {
     q: "Will my project be accepted at a conference?",
@@ -94,7 +95,9 @@ export default function ResearchCohortPage() {
         description="A small, year-long program for highly motivated high school students, with weekly online calls and a mentor. Students each take a research project from first question to finished presentation, with the goal of presenting at a top conference."
       >
         <Button asChild size="lg" className="bg-[#F4C430] hover:bg-[#e0b420] text-[#0B3C5D]">
-          <a href="#interest">Join the interest list</a>
+          <a href={INTEREST_FORM_URL} target="_blank" rel="noopener noreferrer">
+            Fill in the interest form
+          </a>
         </Button>
       </PageHero>
 
@@ -113,7 +116,7 @@ export default function ResearchCohortPage() {
         <div className="container mx-auto px-4">
           <SectionHeader
             title="An hour together every week"
-            description="We plan for top researchers, scientists and PhD students to lead the Saturday calls, with a talk or a session on research skills each week."
+            description="We plan for doctors, top researchers, scientists, medical students and PhD students to lead the Saturday calls, with a talk or a session on research skills each week."
           />
           <div className="max-w-4xl mx-auto">
             <div className="grid md:grid-cols-2 gap-6">
@@ -144,13 +147,19 @@ export default function ResearchCohortPage() {
 
       <section id="interest" className="py-20 bg-muted/50 scroll-mt-16">
         <div className="container mx-auto px-4">
-          <EmailCta
-            title="Join the interest list"
-            description="Send us a short email and we will write back when applications open. If you are under 18, please copy a parent or guardian."
-            buttonLabel="Email us about the cohort"
-            subject="Research cohort interest"
-            fields={["Student first name", "Grade", "School", "Parent or guardian name and email", "Topics you are curious about"]}
-          />
+          <div className="max-w-2xl mx-auto p-8 rounded-xl bg-card border border-border shadow-sm text-center">
+            <h2 className="text-2xl font-semibold text-[#0B3C5D] mb-3">Tell us you are interested</h2>
+            <p className="text-muted-foreground mb-6 max-w-lg mx-auto">
+              Fill in our short Google Form and we will email you when applications open. A parent or guardian can fill
+              it in, or a student aged 13 or older with their permission. It is not an application and does not reserve
+              a place.
+            </p>
+            <Button asChild size="lg" className="bg-[#0B3C5D] hover:bg-[#0a3250] text-white">
+              <a href={INTEREST_FORM_URL} target="_blank" rel="noopener noreferrer">
+                Open the interest form
+              </a>
+            </Button>
+          </div>
           <p className="text-center text-muted-foreground mt-8">
             Are you a researcher who could guide a student?{" "}
             <Link href="/volunteers" className="text-[#0B3C5D] font-medium underline underline-offset-4">

@@ -73,7 +73,7 @@ export default function ProgramsPage() {
           {[
             {
               title: "Student Research Cohort",
-              text: "Grades 9 to 12. A small, year-long program for 2027 with weekly online calls and a mentor. The interest list is open.",
+              text: "Grades 9 to 12. A small, year-long program for 2027 with weekly online calls and a mentor. The interest form is open.",
               href: "/research-cohort",
               label: "About the cohort",
             },
