@@ -42,13 +42,13 @@ const weekly = [
     icon: Mic,
     title: "Talks by researchers",
     description:
-      "We plan to invite leading researchers in medicine and AI to talk about their work and answer questions. We will announce speakers as they confirm.",
+      "We plan to invite top researchers and scientists in medicine and AI to talk about their work and answer questions. We will announce speakers as they confirm.",
   },
   {
     icon: BookOpen,
     title: "How to do research",
     description:
-      "In other weeks, the program lead runs a session on how to conduct research, from reading papers to presenting results.",
+      "In other weeks, we plan for researchers, scientists and PhD students to lead sessions on how to conduct research, from reading papers to presenting results.",
   },
 ]
 
@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "Will my project be accepted at a conference?",
-    a: "We help you prepare and submit, but each conference makes its own decisions.",
+    a: "That is the goal, but each conference makes its own decisions. High school students already give talks and present posters at conferences such as AMIA, the American Medical Informatics Association's meeting. We help you prepare and submit.",
   },
 ]
 
@@ -113,7 +113,7 @@ export default function ResearchCohortPage() {
         <div className="container mx-auto px-4">
           <SectionHeader
             title="An hour together every week"
-            description="Each Saturday call is either a talk by an invited researcher or a session on research skills."
+            description="We plan for top researchers, scientists and PhD students to lead the Saturday calls, with a talk or a session on research skills each week."
           />
           <div className="max-w-4xl mx-auto">
             <div className="grid md:grid-cols-2 gap-6">
@@ -130,25 +130,6 @@ export default function ResearchCohortPage() {
 
       <section className="py-20 bg-background">
         <div className="container mx-auto px-4 max-w-3xl">
-          <SectionHeader title="Who leads the cohort" />
-          <div className="space-y-4 text-muted-foreground leading-relaxed">
-            <p>
-              The program lead has taught computer science students for more than 10 years, worked in industry for 4
-              years, and spent 5 years in research at UNC-Chapel Hill.
-            </p>
-            <p>
-              The program lead has a great passion for working with students and has personally trained many of them in
-              research. High school students already give short talks and present posters at conferences such as AMIA,
-              the American Medical Informatics Association&apos;s meeting. The cohort brings that kind of training into
-              one organized program.
-            </p>
-            <p className="text-sm">YMRF runs the cohort. It is not a UNC-Chapel Hill or AMIA program.</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 bg-muted/50">
-        <div className="container mx-auto px-4 max-w-3xl">
           <SectionHeader title="Common questions" />
           <dl className="space-y-6">
             {faqs.map((faq) => (
@@ -161,7 +142,7 @@ export default function ResearchCohortPage() {
         </div>
       </section>
 
-      <section id="interest" className="py-20 bg-background scroll-mt-16">
+      <section id="interest" className="py-20 bg-muted/50 scroll-mt-16">
         <div className="container mx-auto px-4">
           <EmailCta
             title="Join the interest list"
